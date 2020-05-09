@@ -2,6 +2,9 @@ This page summarizes the status of in-progress translation efforts.
 
 | Language | Introduction | Trusted Committer | Product Owner | Contributor |
 |----------|--------------|-------------------|---------------|-------------|
-| English  | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
-| German  | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
-| Spanish  | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> | <ul><li>- [ ] </li></ul> |
+| English  | X            | X                 |               | X           |
+| German   |              | /                 |               |             |
+| Chinese  | X            |                   |               |             |
+
+`X` signifies _all_ translations done. <br />
+`/` signifies _some_ translations done.
