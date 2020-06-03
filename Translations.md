@@ -4,7 +4,7 @@ This page summarizes the status of in-progress translation efforts.
 |----------|--------------|-------------------|---------------|-------------|
 | English  | X            | X                 |               | X           |
 | German   |              | /                 |               |             |
-| Chinese  | X            |                   |               |             |
+| Chinese  | X            |                   |               | /           |
 
 `X` signifies _all_ translations done. <br />
 `/` signifies _some_ translations done.
