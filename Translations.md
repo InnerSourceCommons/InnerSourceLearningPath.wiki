@@ -3,9 +3,9 @@ This page summarizes the status of in-progress translation efforts.
 | Language | Introduction | Trusted Committer | Product Owner | Contributor |
 |----------|--------------|-------------------|---------------|-------------|
 | English  | X            | X                 |               | X           |
-| German   |              | /                 |               |             |
+| German   | X            | /                 |               |             |
 | Chinese  | X            |                   |               | /           |
-| Japanese | /            |                   |               |             |
+| Japanese | X            |                   |               | /           |
 
 `X` signifies _all_ translations done. <br />
 `/` signifies _some_ translations done.
