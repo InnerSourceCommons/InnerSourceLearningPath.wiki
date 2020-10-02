@@ -6,6 +6,7 @@ This page summarizes the status of in-progress translation efforts.
 | German   | X            | /                 |               |             |
 | Chinese  | X            | X                 |               | X           |
 | Japanese | X            |                   |               | X           |
+| Italian  |              |                   |               |             |
 
 `X` signifies _all_ translations done. <br />
 `/` signifies _some_ translations done.
