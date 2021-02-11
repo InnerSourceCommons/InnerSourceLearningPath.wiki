@@ -5,7 +5,7 @@ This page summarizes the status of in-progress translation efforts.
 | English  | X            | X                 |               | X           |
 | German   | X            | X                 |               |             |
 | Chinese  | X            | X                 | X             | X           |
-| Japanese | X            |                   |               | /           |
+| Japanese | X            | /                 |               | X           |
 | Italian  | X            |                   |               |             |
 | Russian  | X            |                   |               |             |
 
