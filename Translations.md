@@ -3,10 +3,10 @@ This page summarizes the status of in-progress translation efforts.
 | Language | Introduction | Trusted Committer | Product Owner | Contributor |
 |----------|--------------|-------------------|---------------|-------------|
 | English  | X            | X                 |               | X           |
-| German   | X            | X                 |               |             |
+| German   | X            | X                 |               | /           |
 | Chinese  | X            | X                 | X             | X           |
 | Japanese | X            | /                 |               | X           |
-| Italian  | X            |                   |               |             |
+| Italian  | X            |                   |               | X           |
 | Russian  | X            |                   |               |             |
 
 `X` signifies _all_ translations done. <br />
