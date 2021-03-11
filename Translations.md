@@ -8,6 +8,7 @@ This page summarizes the status of in-progress translation efforts.
 | Japanese | X            | /                 |               | X           |
 | Italian  | X            |                   |               | X           |
 | Russian  | X            |                   |               |             |
+| Spanish  | /            |                   |               |             |
 
 `X` signifies _all_ translations done. <br />
 `/` signifies _some_ translations done.
