@@ -6,10 +6,11 @@ This page summarizes the status of in-progress translation efforts.
 |German|X|X| |/|
 |Chinese|X|X|X|X|
 |Japanese|X|X|X|X|
-|Italian|X| | |X|
+|Italian|X|/| |X|
 |Russian|X| | | |
 |Spanish|X|X| |/|
 |French|X| | | |
+|Brazilian Portuguese| | | | |
 
 `X` signifies _all_ translations done. <br />
 `/` signifies _some_ translations done.
